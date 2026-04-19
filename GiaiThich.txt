@@ -1,0 +1,11 @@
+chọn Cách A: dùng URL dạng /bai3/orders/5 kết hợp với @PathVariable.
+
+Giải thích ngắn gọn
+Ở Cách A, số 5 nằm trong đường dẫn URL (URI Path).
+Ở Cách B, số 5 nằm trong chuỗi truy vấn (Query String) sau dấu ?, tức là id=5.
+
+Theo bài học, khi cần lấy ID của một đối tượng cụ thể, cách phù hợp hơn là Cách A vì:
+
+đúng tinh thần RESTful hơn
+URL rõ ràng hơn
+thể hiện trực tiếp tài nguyên đang được truy cập là đơn hàng số 5
